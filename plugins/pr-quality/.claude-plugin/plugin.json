@@ -1,0 +1,18 @@
+{
+  "name": "pr-quality",
+  "version": "1.0.0",
+  "description": "Write or revise pull request descriptions that help reviewers understand the change.",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "homepage": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "pull-request",
+    "github",
+    "review",
+    "documentation"
+  ]
+}

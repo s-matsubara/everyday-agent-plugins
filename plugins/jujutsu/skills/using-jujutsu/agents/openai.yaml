@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jujutsu"
+  short_description: "Operate Jujutsu repositories safely"
+  default_prompt: "Use $using-jujutsu to inspect and operate this Jujutsu repository with the appropriate jj workflow."

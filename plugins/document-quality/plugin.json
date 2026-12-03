@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "document-quality",
+  "version": "1.0.0",
+  "description": "Write and review software documentation, open source community docs, and workplace documents.",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "document-quality",
+    "authoring-documents",
+    "reviewing-documents"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Document Quality",
+        "shortDescription": "Write and review documents",
+        "longDescription": "Write and review software documentation, open source community docs, and workplace documents.",
+        "developerName": "Suguru Matsubara",
+        "category": "Productivity",
+        "capabilities": [
+          "Software, community, and workplace document authoring",
+          "Software, community, and workplace document review"
+        ],
+        "defaultPrompt": [
+          "Draft a document for its intended readers.",
+          "Review this document for completeness and usability."
+        ]
+      }
+    }
+  }
+}

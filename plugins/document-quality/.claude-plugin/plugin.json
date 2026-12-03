@@ -1,0 +1,17 @@
+{
+  "name": "document-quality",
+  "version": "1.0.0",
+  "description": "Write and review software documentation, open source community docs, and workplace documents.",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "homepage": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "document-quality",
+    "authoring-documents",
+    "reviewing-documents"
+  ]
+}

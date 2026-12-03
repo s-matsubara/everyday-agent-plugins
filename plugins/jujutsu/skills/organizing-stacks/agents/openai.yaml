@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jujutsu Organize Stack"
+  short_description: "Organize a Jujutsu stack into review-ready changes"
+  default_prompt: "Use $organizing-stacks to reorganize Jujutsu changes into review-ready units while preserving user-approved change boundaries."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maintaining Comments"
+  short_description: "Keep inline code comments accurate and useful"
+  default_prompt: "Use $maintaining-comments to review the inline comments affected by the current changes."

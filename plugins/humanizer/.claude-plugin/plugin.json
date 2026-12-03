@@ -1,0 +1,11 @@
+{
+  "name": "humanizer",
+  "version": "1.0.0",
+  "description": "Humanizer JA と yomiyasu を順に使い、日本語の文章を自然に整えます。",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT"
+}

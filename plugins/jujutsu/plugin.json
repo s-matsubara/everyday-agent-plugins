@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jujutsu",
+  "version": "1.0.0",
+  "description": "Jujutsu workflows with pre-edit change guidance, a raw Git command guard, and review-ready change stack organization.",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "jujutsu",
+    "jj",
+    "version-control",
+    "change-stack"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Jujutsu",
+        "shortDescription": "Operate Jujutsu repositories and organize change stacks.",
+        "longDescription": "Loads Jujutsu guidance when a thread starts in a Jujutsu workspace, requires an appropriate change description before file edits, blocks detected raw Git commands with jj guidance, and organizes mixed changes into review-ready semantic stacks.",
+        "developerName": "Suguru Matsubara",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Repository inspection",
+          "Version control",
+          "Session-start workflow guidance",
+          "Git command guard",
+          "Change stack organization"
+        ],
+        "defaultPrompt": [
+          "Inspect this Jujutsu repository and summarize the current change.",
+          "Use $using-jujutsu to perform the requested version-control operation.",
+          "Use $organizing-stacks to make this stack review-ready."
+        ]
+      },
+      "hooks": "./hooks/hooks.json"
+    }
+  }
+}

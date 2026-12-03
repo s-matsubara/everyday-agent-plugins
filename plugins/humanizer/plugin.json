@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "humanizer",
+  "version": "1.0.0",
+  "description": "Humanizer JA と yomiyasu を順に使い、日本語の文章を自然に整えます。",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Japanese Humanizer",
+        "shortDescription": "AIっぽい日本語を自然な文章に整えます。",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "`$humanizer:humanizing-text` を使って、この日本語の文章を推敲してください。"
+        ]
+      }
+    }
+  }
+}

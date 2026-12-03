@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-quality",
+  "version": "1.0.0",
+  "description": "Code quality workflows for keeping program comments necessary, accurate, and maintainable.",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "code-quality",
+    "code-comments",
+    "comments",
+    "maintainability"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Code Quality",
+        "shortDescription": "Keep program comments necessary and maintainable.",
+        "longDescription": "Code quality workflows for adding only necessary program comments, maintaining comments affected by code changes, and removing comments that repeat or contradict the code.",
+        "developerName": "Suguru Matsubara",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Inline comment admission checks",
+          "Comment and code consistency",
+          "Redundant comment removal",
+          "Comment scope control"
+        ],
+        "defaultPrompt": [
+          "Review the inline comments affected by this code change."
+        ]
+      }
+    }
+  }
+}

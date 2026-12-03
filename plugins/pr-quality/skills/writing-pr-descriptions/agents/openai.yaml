@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing PR Descriptions"
+  short_description: "Write low-cognitive-load PR descriptions"
+  default_prompt: "Use $writing-pr-descriptions to write a clear PR description that helps reviewers understand the change."

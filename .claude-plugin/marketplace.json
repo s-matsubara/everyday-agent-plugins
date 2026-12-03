@@ -1,0 +1,41 @@
+{
+  "name": "everyday-agent-plugins",
+  "owner": {
+    "name": "Suguru Matsubara"
+  },
+  "metadata": {
+    "description": "A collection of plugins for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "jujutsu",
+      "source": "./plugins/jujutsu",
+      "description": "Jujutsu workflows with a raw Git command guard and change stack organization",
+      "version": "1.0.0"
+    },
+    {
+      "name": "humanizer",
+      "source": "./plugins/humanizer",
+      "description": "Humanizer JA と yomiyasu を順に使い、日本語の文章を自然に整えます。",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pr-quality",
+      "source": "./plugins/pr-quality",
+      "description": "Write or revise pull request descriptions that help reviewers understand the change.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "code-quality",
+      "source": "./plugins/code-quality",
+      "description": "Code quality workflows for keeping program comments necessary, accurate, and maintainable.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "document-quality",
+      "source": "./plugins/document-quality",
+      "description": "Write and review software documentation, open source community docs, and workplace documents.",
+      "version": "1.0.0"
+    }
+  ]
+}

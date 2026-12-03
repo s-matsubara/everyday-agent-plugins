@@ -1,0 +1,68 @@
+{
+  "name": "everyday-agent-plugins",
+  "interface": {
+    "displayName": "Everyday Agent Plugins"
+  },
+  "plugins": [
+    {
+      "name": "jujutsu",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jujutsu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/humanizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "pr-quality",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pr-quality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "code-quality",
+      "source": {
+        "source": "local",
+        "path": "./plugins/code-quality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "document-quality",
+      "source": {
+        "source": "local",
+        "path": "./plugins/document-quality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

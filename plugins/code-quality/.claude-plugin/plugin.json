@@ -1,0 +1,18 @@
+{
+  "name": "code-quality",
+  "version": "1.0.0",
+  "description": "Code quality workflows for keeping program comments necessary, accurate, and maintainable.",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "homepage": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "code-quality",
+    "code-comments",
+    "comments",
+    "maintainability"
+  ]
+}

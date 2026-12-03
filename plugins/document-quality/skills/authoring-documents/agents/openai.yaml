@@ -1,0 +1,4 @@
+interface:
+  display_name: "Authoring Documents"
+  short_description: "Plan, draft, and revise documents"
+  default_prompt: "Use $authoring-documents to draft a document for its intended readers."

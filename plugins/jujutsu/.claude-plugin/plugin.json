@@ -1,0 +1,18 @@
+{
+  "name": "jujutsu",
+  "version": "1.0.0",
+  "description": "Jujutsu workflows with pre-edit change guidance, a raw Git command guard, and review-ready change stack organization.",
+  "author": {
+    "name": "Suguru Matsubara",
+    "url": "https://github.com/s-matsubara"
+  },
+  "homepage": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "repository": "https://github.com/s-matsubara/everyday-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "jujutsu",
+    "jj",
+    "version-control",
+    "change-stack"
+  ]
+}

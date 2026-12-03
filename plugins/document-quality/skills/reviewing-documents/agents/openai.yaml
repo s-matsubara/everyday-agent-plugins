@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reviewing Documents"
+  short_description: "Review documents for completeness and usability"
+  default_prompt: "Use $reviewing-documents to identify improvements that would help readers use this document."

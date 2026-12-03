@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizing Japanese Text"
+  short_description: "Polish Japanese prose for natural phrasing and readability"
+  default_prompt: "`$humanizer:humanizing-text` を使って、この日本語の文章を自然で読みやすく整えてください。"
